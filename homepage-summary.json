@@ -1085,7 +1085,7 @@
       }
     }
   },
-  "generated_at": "2026-11-30T07:08:28.322406+00:00",
+  "generated_at": "2026-11-30T16:49:12.652889+00:00",
   "homepage_default": {
     "comparison": "Corse vs Bouches-du-Rhone - reseau traditionnel",
     "gazole": {
@@ -1103,24 +1103,18 @@
   "margin_gazole": {
     "all": {
       "latest": {
+        "bdr": 19.56,
+        "corse": 43.98,
+        "date": "2026-11-23",
+        "ecart": 24.42
+      },
+      "previous": {
         "bdr": 18.19,
         "corse": 38.61,
         "date": "2026-11-16",
         "ecart": 20.42
       },
-      "previous": {
-        "bdr": 17.2,
-        "corse": 36.17,
-        "date": "2026-11-09",
-        "ecart": 18.97
-      },
       "recent": [
-        {
-          "bdr": 30.49,
-          "corse": 38.67,
-          "date": "2026-09-28",
-          "ecart": 8.19
-        },
         {
           "bdr": 29.67,
           "corse": 38.34,
@@ -1162,29 +1156,29 @@
           "corse": 38.61,
           "date": "2026-11-16",
           "ecart": 20.42
+        },
+        {
+          "bdr": 19.56,
+          "corse": 43.98,
+          "date": "2026-11-23",
+          "ecart": 24.42
         }
       ]
     },
     "network": {
       "latest": {
+        "bdr": 23.81,
+        "corse": 43.98,
+        "date": "2026-11-23",
+        "ecart": 20.17
+      },
+      "previous": {
         "bdr": 22.67,
         "corse": 38.61,
         "date": "2026-11-16",
         "ecart": 15.94
       },
-      "previous": {
-        "bdr": 22.06,
-        "corse": 36.17,
-        "date": "2026-11-09",
-        "ecart": 14.11
-      },
       "recent": [
-        {
-          "bdr": 31.91,
-          "corse": 38.67,
-          "date": "2026-09-28",
-          "ecart": 6.76
-        },
         {
           "bdr": 31.73,
           "corse": 38.34,
@@ -1226,10 +1220,16 @@
           "corse": 38.61,
           "date": "2026-11-16",
           "ecart": 15.94
+        },
+        {
+          "bdr": 23.81,
+          "corse": 43.98,
+          "date": "2026-11-23",
+          "ecart": 20.17
         }
       ]
     },
-    "ufip_last_observed_date": "2026-11-20"
+    "ufip_last_observed_date": "2026-11-27"
   },
   "methodology": {
     "bdr_category_policy": {
@@ -1568,12 +1568,12 @@
     }
   },
   "source": {
-    "c1_release_published_at": "2026-11-30T06:12:52Z",
-    "c1_release_tag": "a4c-v2-shared-20261130T061248Z-46364120665",
-    "c1_snapshot_sha256": "22ee94a5aa224b1a790984ddc89d60a9a570a414d2c9a3962fb460ebf1732950",
+    "c1_release_published_at": "2026-11-30T16:23:17Z",
+    "c1_release_tag": "a4c-v2-shared-20261130T162314Z-46460219803",
+    "c1_snapshot_sha256": "48295d33dd8d5e4ad3dab8dc745b90a7336c652de902ce893d7e8a513302ad3c",
     "daily_data_through": "2026-11-29",
     "official_source_max_date": "2026-11-29",
-    "ufip_last_observed_date": "2026-11-20",
+    "ufip_last_observed_date": "2026-11-27",
     "ufip_reference_source": "Thomson-Reuters",
     "ufip_smoothing": "5-day moving average",
     "ufip_unit": "EUR/L",
