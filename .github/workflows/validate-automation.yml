@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 env:
   PYTHONPATH: .
@@ -39,6 +40,12 @@ jobs:
           pathlib.Path('/tmp/carburantscorse2-inline.js').write_text('\n'.join(blocks), encoding='utf-8')
           PY
           node --check /tmp/carburantscorse2-inline.js
+      - name: Read-only reconciliation against real C1 release and current C2 Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE_REBUILD: 'false'
+        run: python -m scripts.c2_dispatch_gate
+
       - name: Pin latest validated C1 V2 bundle
         id: c1
         env:
