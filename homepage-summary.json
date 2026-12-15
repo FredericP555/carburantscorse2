@@ -4,20 +4,31 @@
       "all": {
         "daily": {
           "four_weeks_ago": {
-            "bdr_ht_eur_l": 1.7922,
-            "bdr_ttc_eur_l": 2.1507,
-            "corse_ht_eur_l": 1.9756,
-            "corse_ttc_eur_l": 2.2324,
-            "date": "2026-11-15",
-            "gap_ht_c_l": 18.34,
-            "n_bdr": 251,
-            "n_bdr_guard": 251,
-            "n_corse": 115
+            "bdr_ht_eur_l": 1.7898,
+            "bdr_ttc_eur_l": 2.1478,
+            "corse_ht_eur_l": 1.9736,
+            "corse_ttc_eur_l": 2.2301,
+            "date": "2026-11-16",
+            "gap_ht_c_l": 18.38,
+            "n_bdr": 245,
+            "n_bdr_guard": 245,
+            "n_corse": 117
           },
-          "gap_change_4w_c_l": -1.05,
-          "gap_change_wow_c_l": -0.26,
+          "gap_change_4w_c_l": -1.55,
+          "gap_change_wow_c_l": -0.46,
           "gap_change_yoy_c_l": null,
           "latest": {
+            "bdr_ht_eur_l": 1.6534,
+            "bdr_ttc_eur_l": 1.9841,
+            "corse_ht_eur_l": 1.8217,
+            "corse_ttc_eur_l": 2.0585,
+            "date": "2026-12-14",
+            "gap_ht_c_l": 16.83,
+            "n_bdr": 248,
+            "n_bdr_guard": 248,
+            "n_corse": 123
+          },
+          "previous": {
             "bdr_ht_eur_l": 1.6593,
             "bdr_ttc_eur_l": 1.9912,
             "corse_ht_eur_l": 1.8322,
@@ -28,29 +39,7 @@
             "n_bdr_guard": 251,
             "n_corse": 123
           },
-          "previous": {
-            "bdr_ht_eur_l": 1.6584,
-            "bdr_ttc_eur_l": 1.9901,
-            "corse_ht_eur_l": 1.834,
-            "corse_ttc_eur_l": 2.0724,
-            "date": "2026-12-12",
-            "gap_ht_c_l": 17.55,
-            "n_bdr": 254,
-            "n_bdr_guard": 254,
-            "n_corse": 123
-          },
           "recent": [
-            {
-              "bdr_ht_eur_l": 1.6998,
-              "bdr_ttc_eur_l": 2.0397,
-              "corse_ht_eur_l": 1.9173,
-              "corse_ttc_eur_l": 2.1665,
-              "date": "2026-12-06",
-              "gap_ht_c_l": 21.75,
-              "n_bdr": 253,
-              "n_bdr_guard": 253,
-              "n_corse": 124
-            },
             {
               "bdr_ht_eur_l": 1.6995,
               "bdr_ttc_eur_l": 2.0394,
@@ -126,6 +115,17 @@
               "gap_ht_c_l": 17.29,
               "n_bdr": 251,
               "n_bdr_guard": 251,
+              "n_corse": 123
+            },
+            {
+              "bdr_ht_eur_l": 1.6534,
+              "bdr_ttc_eur_l": 1.9841,
+              "corse_ht_eur_l": 1.8217,
+              "corse_ttc_eur_l": 2.0585,
+              "date": "2026-12-14",
+              "gap_ht_c_l": 16.83,
+              "n_bdr": 248,
+              "n_bdr_guard": 248,
               "n_corse": 123
             }
           ],
@@ -274,20 +274,31 @@
       "network": {
         "daily": {
           "four_weeks_ago": {
-            "bdr_ht_eur_l": 1.8411,
-            "bdr_ttc_eur_l": 2.2094,
-            "corse_ht_eur_l": 1.9756,
-            "corse_ttc_eur_l": 2.2324,
-            "date": "2026-11-15",
-            "gap_ht_c_l": 13.44,
-            "n_bdr": 108,
-            "n_bdr_guard": 251,
-            "n_corse": 115
+            "bdr_ht_eur_l": 1.834,
+            "bdr_ttc_eur_l": 2.2009,
+            "corse_ht_eur_l": 1.9736,
+            "corse_ttc_eur_l": 2.2301,
+            "date": "2026-11-16",
+            "gap_ht_c_l": 13.95,
+            "n_bdr": 107,
+            "n_bdr_guard": 245,
+            "n_corse": 117
           },
-          "gap_change_4w_c_l": -0.26,
-          "gap_change_wow_c_l": -0.29,
+          "gap_change_4w_c_l": -1.26,
+          "gap_change_wow_c_l": -0.49,
           "gap_change_yoy_c_l": null,
           "latest": {
+            "bdr_ht_eur_l": 1.6948,
+            "bdr_ttc_eur_l": 2.0337,
+            "corse_ht_eur_l": 1.8217,
+            "corse_ttc_eur_l": 2.0585,
+            "date": "2026-12-14",
+            "gap_ht_c_l": 12.69,
+            "n_bdr": 108,
+            "n_bdr_guard": 248,
+            "n_corse": 123
+          },
+          "previous": {
             "bdr_ht_eur_l": 1.7004,
             "bdr_ttc_eur_l": 2.0405,
             "corse_ht_eur_l": 1.8322,
@@ -298,29 +309,7 @@
             "n_bdr_guard": 251,
             "n_corse": 123
           },
-          "previous": {
-            "bdr_ht_eur_l": 1.6993,
-            "bdr_ttc_eur_l": 2.0392,
-            "corse_ht_eur_l": 1.834,
-            "corse_ttc_eur_l": 2.0724,
-            "date": "2026-12-12",
-            "gap_ht_c_l": 13.47,
-            "n_bdr": 110,
-            "n_bdr_guard": 254,
-            "n_corse": 123
-          },
           "recent": [
-            {
-              "bdr_ht_eur_l": 1.7346,
-              "bdr_ttc_eur_l": 2.0815,
-              "corse_ht_eur_l": 1.9173,
-              "corse_ttc_eur_l": 2.1665,
-              "date": "2026-12-06",
-              "gap_ht_c_l": 18.27,
-              "n_bdr": 110,
-              "n_bdr_guard": 253,
-              "n_corse": 124
-            },
             {
               "bdr_ht_eur_l": 1.7352,
               "bdr_ttc_eur_l": 2.0823,
@@ -396,6 +385,17 @@
               "gap_ht_c_l": 13.18,
               "n_bdr": 109,
               "n_bdr_guard": 251,
+              "n_corse": 123
+            },
+            {
+              "bdr_ht_eur_l": 1.6948,
+              "bdr_ttc_eur_l": 2.0337,
+              "corse_ht_eur_l": 1.8217,
+              "corse_ttc_eur_l": 2.0585,
+              "date": "2026-12-14",
+              "gap_ht_c_l": 12.69,
+              "n_bdr": 108,
+              "n_bdr_guard": 248,
               "n_corse": 123
             }
           ],
@@ -546,20 +546,31 @@
       "all": {
         "daily": {
           "four_weeks_ago": {
-            "bdr_ht_eur_l": 1.7285,
-            "bdr_ttc_eur_l": 2.0742,
-            "corse_ht_eur_l": 1.8295,
-            "corse_ttc_eur_l": 2.0673,
-            "date": "2026-11-15",
-            "gap_ht_c_l": 10.1,
+            "bdr_ht_eur_l": 1.7228,
+            "bdr_ttc_eur_l": 2.0674,
+            "corse_ht_eur_l": 1.8266,
+            "corse_ttc_eur_l": 2.064,
+            "date": "2026-11-16",
+            "gap_ht_c_l": 10.38,
             "n_bdr": 51,
             "n_bdr_guard": 51,
             "n_corse": 122
           },
-          "gap_change_4w_c_l": 1.17,
-          "gap_change_wow_c_l": -0.26,
+          "gap_change_4w_c_l": 0.77,
+          "gap_change_wow_c_l": -0.12,
           "gap_change_yoy_c_l": null,
           "latest": {
+            "bdr_ht_eur_l": 1.6498,
+            "bdr_ttc_eur_l": 1.9797,
+            "corse_ht_eur_l": 1.7612,
+            "corse_ttc_eur_l": 1.9902,
+            "date": "2026-12-14",
+            "gap_ht_c_l": 11.15,
+            "n_bdr": 51,
+            "n_bdr_guard": 51,
+            "n_corse": 125
+          },
+          "previous": {
             "bdr_ht_eur_l": 1.649,
             "bdr_ttc_eur_l": 1.9788,
             "corse_ht_eur_l": 1.7617,
@@ -570,29 +581,7 @@
             "n_bdr_guard": 53,
             "n_corse": 125
           },
-          "previous": {
-            "bdr_ht_eur_l": 1.6464,
-            "bdr_ttc_eur_l": 1.9757,
-            "corse_ht_eur_l": 1.7617,
-            "corse_ttc_eur_l": 1.9907,
-            "date": "2026-12-12",
-            "gap_ht_c_l": 11.53,
-            "n_bdr": 54,
-            "n_bdr_guard": 54,
-            "n_corse": 125
-          },
           "recent": [
-            {
-              "bdr_ht_eur_l": 1.6527,
-              "bdr_ttc_eur_l": 1.9833,
-              "corse_ht_eur_l": 1.7653,
-              "corse_ttc_eur_l": 1.9947,
-              "date": "2026-12-06",
-              "gap_ht_c_l": 11.25,
-              "n_bdr": 52,
-              "n_bdr_guard": 52,
-              "n_corse": 125
-            },
             {
               "bdr_ht_eur_l": 1.6541,
               "bdr_ttc_eur_l": 1.9849,
@@ -668,6 +657,17 @@
               "gap_ht_c_l": 11.27,
               "n_bdr": 53,
               "n_bdr_guard": 53,
+              "n_corse": 125
+            },
+            {
+              "bdr_ht_eur_l": 1.6498,
+              "bdr_ttc_eur_l": 1.9797,
+              "corse_ht_eur_l": 1.7612,
+              "corse_ttc_eur_l": 1.9902,
+              "date": "2026-12-14",
+              "gap_ht_c_l": 11.15,
+              "n_bdr": 51,
+              "n_bdr_guard": 51,
               "n_corse": 125
             }
           ],
@@ -816,20 +816,31 @@
       "network": {
         "daily": {
           "four_weeks_ago": {
-            "bdr_ht_eur_l": 1.7577,
-            "bdr_ttc_eur_l": 2.1092,
-            "corse_ht_eur_l": 1.8295,
-            "corse_ttc_eur_l": 2.0673,
-            "date": "2026-11-15",
-            "gap_ht_c_l": 7.18,
+            "bdr_ht_eur_l": 1.7519,
+            "bdr_ttc_eur_l": 2.1023,
+            "corse_ht_eur_l": 1.8266,
+            "corse_ttc_eur_l": 2.064,
+            "date": "2026-11-16",
+            "gap_ht_c_l": 7.47,
             "n_bdr": 28,
             "n_bdr_guard": 51,
             "n_corse": 122
           },
-          "gap_change_4w_c_l": 3.01,
-          "gap_change_wow_c_l": -0.49,
+          "gap_change_4w_c_l": 2.38,
+          "gap_change_wow_c_l": -0.34,
           "gap_change_yoy_c_l": null,
           "latest": {
+            "bdr_ht_eur_l": 1.6627,
+            "bdr_ttc_eur_l": 1.9953,
+            "corse_ht_eur_l": 1.7612,
+            "corse_ttc_eur_l": 1.9902,
+            "date": "2026-12-14",
+            "gap_ht_c_l": 9.85,
+            "n_bdr": 28,
+            "n_bdr_guard": 51,
+            "n_corse": 125
+          },
+          "previous": {
             "bdr_ht_eur_l": 1.6599,
             "bdr_ttc_eur_l": 1.9918,
             "corse_ht_eur_l": 1.7617,
@@ -840,29 +851,7 @@
             "n_bdr_guard": 53,
             "n_corse": 125
           },
-          "previous": {
-            "bdr_ht_eur_l": 1.655,
-            "bdr_ttc_eur_l": 1.986,
-            "corse_ht_eur_l": 1.7617,
-            "corse_ttc_eur_l": 1.9907,
-            "date": "2026-12-12",
-            "gap_ht_c_l": 10.68,
-            "n_bdr": 31,
-            "n_bdr_guard": 54,
-            "n_corse": 125
-          },
           "recent": [
-            {
-              "bdr_ht_eur_l": 1.6633,
-              "bdr_ttc_eur_l": 1.996,
-              "corse_ht_eur_l": 1.7653,
-              "corse_ttc_eur_l": 1.9947,
-              "date": "2026-12-06",
-              "gap_ht_c_l": 10.19,
-              "n_bdr": 30,
-              "n_bdr_guard": 52,
-              "n_corse": 125
-            },
             {
               "bdr_ht_eur_l": 1.6656,
               "bdr_ttc_eur_l": 1.9987,
@@ -938,6 +927,17 @@
               "gap_ht_c_l": 10.19,
               "n_bdr": 30,
               "n_bdr_guard": 53,
+              "n_corse": 125
+            },
+            {
+              "bdr_ht_eur_l": 1.6627,
+              "bdr_ttc_eur_l": 1.9953,
+              "corse_ht_eur_l": 1.7612,
+              "corse_ttc_eur_l": 1.9902,
+              "date": "2026-12-14",
+              "gap_ht_c_l": 9.85,
+              "n_bdr": 28,
+              "n_bdr_guard": 51,
               "n_corse": 125
             }
           ],
@@ -1085,7 +1085,7 @@
       }
     }
   },
-  "generated_at": "2026-12-14T22:20:07.603159+00:00",
+  "generated_at": "2026-12-15T05:44:02.698967+00:00",
   "homepage_default": {
     "comparison": "Corse vs Bouches-du-Rhone - reseau traditionnel",
     "gazole": {
@@ -1246,7 +1246,7 @@
     "weekly_switch_date": "2026-07-27"
   },
   "quality": {
-    "r2_calls": 6863,
+    "r2_calls": 6870,
     "r2_unavailable": 0,
     "source_revision_reconciliation_count": 185,
     "source_revision_reconciliations_recent": [
@@ -1426,7 +1426,7 @@
       "latest_at_cap_share": 0.0,
       "latest_market_pressure": false,
       "latest_near_share": 0.0,
-      "latest_non_total_p75": 2.1,
+      "latest_non_total_p75": 2.087,
       "latest_non_total_stations": 78,
       "latest_total_stations": 45,
       "phases": [
@@ -1492,10 +1492,10 @@
       "current_active": true,
       "current_active_since": "2026-03-12",
       "current_cap": 1.99,
-      "latest_at_cap_count": 16,
-      "latest_at_cap_share": 0.4,
+      "latest_at_cap_count": 15,
+      "latest_at_cap_share": 0.375,
       "latest_market_pressure": true,
-      "latest_near_share": 0.4,
+      "latest_near_share": 0.375,
       "latest_non_total_p75": 1.999,
       "latest_non_total_stations": 78,
       "latest_total_stations": 40,
@@ -1527,7 +1527,7 @@
         {
           "cap": 1.99,
           "d1": "2026-03-12",
-          "d2": "2026-12-13",
+          "d2": "2026-12-14",
           "phase_id": "SP95:2026-03-12:1.990"
         }
       ],
@@ -1550,7 +1550,7 @@
         },
         {
           "d1": "2026-03-12",
-          "d2": "2026-12-13"
+          "d2": "2026-12-14"
         }
       ],
       "rule": {
@@ -1568,11 +1568,11 @@
     }
   },
   "source": {
-    "c1_release_published_at": "2026-12-14T21:48:20Z",
-    "c1_release_tag": "a4c-v2-shared-20261214T214817Z-49400166484",
-    "c1_snapshot_sha256": "63da6e0929fa7053b9f2870ddf469bdd4a564ef28cc1c39d1b07836407bcbd97",
-    "daily_data_through": "2026-12-13",
-    "official_source_max_date": "2026-12-13",
+    "c1_release_published_at": "2026-12-15T05:21:38Z",
+    "c1_release_tag": "a4c-v2-shared-20261215T052133Z-49469636091",
+    "c1_snapshot_sha256": "ac98138ecbd8f73c07b81a0df968e032c832cf3d62ce318d220ef98f964a566d",
+    "daily_data_through": "2026-12-14",
+    "official_source_max_date": "2026-12-14",
     "ufip_last_observed_date": "2026-12-11",
     "ufip_reference_source": "Thomson-Reuters",
     "ufip_smoothing": "5-day moving average",
