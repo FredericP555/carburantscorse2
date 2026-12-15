@@ -78,29 +78,9 @@ jobs:
           release_json=$(gh release list \
             --repo FredericP555/carburantscorse1 \
             --limit 50 \
-            --json tagName,publishedAt)
+            --json tagName,publishedAt,isDraft,isPrerelease)
 
-          latest_today=$(RELEASE_JSON="$release_json" TODAY="$today" python - <<'PY'
-          import json
-          import os
-          from datetime import datetime
-          from zoneinfo import ZoneInfo
-
-          items = json.loads(os.environ['RELEASE_JSON'])
-          today = os.environ['TODAY']
-          rows = []
-          for item in items:
-              tag = str(item.get('tagName') or '')
-              published = item.get('publishedAt')
-              if not tag.startswith('a4c-v2-shared-') or not published:
-                  continue
-              local = datetime.fromisoformat(published.replace('Z', '+00:00')).astimezone(ZoneInfo('Europe/Paris'))
-              if local.date().isoformat() == today:
-                  rows.append((published, tag))
-          print(max(rows)[1] if rows else '')
-          PY
-          )
-
+          latest_today=$(printf '%s' "$release_json" | python scripts/weekly_cycle.py --as-of "$today")
           data_json=$(gh api \
             -H "Accept: application/vnd.github+json" \
             -H "X-GitHub-Api-Version: 2022-11-28" \
@@ -186,16 +166,16 @@ jobs:
 
           if [ -z "$latest_today" ]; then
             action="none"
-            reason="no validated C1 release exists today; C2 has no new weekly input to process"
+            reason="no validated C1 release exists in the current weekly cycle; C2 has no new weekly input to process"
           elif [ -n "$business_run" ]; then
             action="none"
-            reason="C2 business success is proven for today's latest C1 release and still matches current repository/Pages content: $latest_today (verifier run $business_run)"
+            reason="C2 business success is proven for this cycle's latest C1 release and still matches current repository/Pages content: $latest_today (verifier run $business_run)"
           elif [ "$active_update" -gt 0 ] || [ "$active_verify" -gt 0 ]; then
             action="wait"
             reason="C2 production or end-to-end verification is still active"
           elif [ "$data_tag" != "$latest_today" ] || [ "$summary_tag" != "$latest_today" ]; then
             action="full-update"
-            reason="C2 repository content has not consumed today's latest C1 release"
+            reason="C2 repository content has not consumed this cycle's latest C1 release"
           elif [ -z "$release_snapshot" ] || [ "$data_snapshot" != "$summary_snapshot" ] || [ "$data_snapshot" != "$release_snapshot" ]; then
             action="full-update"
             reason="C2 local C1 provenance is inconsistent with the referenced release asset"
@@ -250,7 +230,7 @@ jobs:
         run: |
           {
             echo '## C2 business-aware weekly watchdog'
-            echo "- Latest C1 release today: ${{ steps.state.outputs.c1_release_today || 'none' }}"
+            echo "- Latest C1 release this cycle: ${{ steps.state.outputs.c1_release_today || 'none' }}"
             echo "- C1 release in C2 data.json: ${{ steps.state.outputs.data_c1_release || 'none' }}"
             echo "- C1 release in homepage summary: ${{ steps.state.outputs.summary_c1_release || 'none' }}"
             echo "- Matching current business-success run: ${{ steps.state.outputs.business_run || 'none' }}"
