@@ -7,6 +7,12 @@ on:
     paths:
       - .github/workflows/retry-after-c1.yml
   workflow_dispatch:
+    inputs:
+      source_release:
+        description: 'Optional C1 publication signal for traceability; always reconcile latest release'
+        type: string
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -15,6 +21,7 @@ permissions:
 
 jobs:
   retry:
+    if: github.repository == 'FredericP555/carburantscorse2' && github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
@@ -65,21 +72,35 @@ jobs:
       - name: Checkout current C2 content for receipt validation
         if: steps.clock.outputs.selected == 'true'
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          ref: main
 
       - name: Evaluate latest C1 release against C2 business success
         if: steps.clock.outputs.selected == 'true'
         id: state
         env:
           GH_TOKEN: ${{ github.token }}
+          SOURCE_RELEASE: ${{ inputs.source_release }}
         shell: bash
         run: |
           set -euo pipefail
+          if [ -n "$SOURCE_RELEASE" ]; then
+            [[ "$SOURCE_RELEASE" =~ ^a4c-v2-shared-[0-9]{8}T[0-9]{6}Z-[1-9][0-9]*$ ]]
+            echo "C1 synchronization signal: $SOURCE_RELEASE (reconcile newest release, not stale signal)"
+          fi
+          cycle_tag=$(gh release list --repo FredericP555/carburantscorse1 --limit 50 --json tagName,publishedAt,isDraft,isPrerelease | python scripts/weekly_cycle.py)
+          if [ -z "$cycle_tag" ]; then
+            echo "action=none" >> "$GITHUB_OUTPUT"
+            echo "reason=no validated C1 release in current weekly cycle" >> "$GITHUB_OUTPUT"
+            echo "No validated C1 release in current weekly cycle; await C1 or next Cloudflare slot."
+            exit 0
+          fi
 
           c1=$(gh release list \
             --repo FredericP555/carburantscorse1 \
             --limit 50 \
-            --json tagName,publishedAt \
-            --jq '[.[] | select(.tagName | startswith("a4c-v2-shared-"))] | sort_by(.publishedAt) | reverse | .[0]')
+            --json tagName,publishedAt,isDraft,isPrerelease \
+            --jq '[.[] | select(.tagName | test("^a4c-v2-shared-[0-9]{8}T[0-9]{6}Z-[1-9][0-9]*$")) | select(.isDraft == false and .isPrerelease == false)] | sort_by(.publishedAt) | reverse | .[0]')
           tag=$(printf '%s' "$c1" | jq -r '.tagName // ""')
           published=$(printf '%s' "$c1" | jq -r '.publishedAt // ""')
           if [ -z "$tag" ] || [ -z "$published" ]; then
