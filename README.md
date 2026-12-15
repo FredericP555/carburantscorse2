@@ -1,5 +1,7 @@
 # Prix des carburants — Corse vs Bouches-du-Rhône (2022–2026)
 
+> **Documentation commune C1–C2–C3 :** [Architecture, historique et exploitation de l'Observatoire A4C](https://github.com/FredericP555/carburantscorse1/blob/main/docs/ARCHITECTURE_A4C.md). Ce document décrit l'architecture actuelle, les phases successives, la coordination UFIP, les procédures de secours et les preuves de validation. Les README et documents méthodologiques propres à chaque dépôt restent applicables à leurs périmètres respectifs.
+
 Analyse de l'écart de prix hors taxes et de la marge de distribution du carburant entre la Corse et les Bouches-du-Rhône.
 
 ## Contenu
